@@ -62,7 +62,7 @@ onMounted(loadProfile)
 </script>
 
 <template>
-  <div class="page">
+  <div class="page auth-page">
     <div class="card auth-card">
       <h1>{{ t('profile.title') }}</h1>
 

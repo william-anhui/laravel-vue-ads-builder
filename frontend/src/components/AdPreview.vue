@@ -123,10 +123,16 @@ onBeforeUnmount(() => {
 <style scoped>
 .ad-preview {
   position: relative;
-  border: 1px solid #e2e8f0;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 16px;
   overflow: hidden;
   background: #fff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  transition: box-shadow 0.25s ease;
+}
+
+.ad-preview:hover {
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
 }
 
 /* ── toolbar ─────────────────────────────────────── */
@@ -135,21 +141,23 @@ onBeforeUnmount(() => {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 8px 12px;
-  background: #f1f5f9;
-  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 14px;
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
 }
 
 .ad-preview__title {
-  font-size: 13px;
-  font-weight: 600;
-  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .ad-preview__actions {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
 }
 
 .ad-preview__btn {
@@ -162,19 +170,20 @@ onBeforeUnmount(() => {
   border: none;
   border-radius: 8px;
   background: transparent;
-  color: #475569;
+  color: #64748b;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s;
+  transition: all 0.2s ease;
 }
 
 .ad-preview__btn:hover {
-  background: #e2e8f0;
-  color: #0f172a;
+  background: rgba(79, 70, 229, 0.08);
+  color: #4f46e5;
 }
 
 /* ── iframe ──────────────────────────────────────── */
 .ad-preview__frame-wrap {
   position: relative;
+  background: #fafbfc;
 }
 
 .ad-preview__frame-wrap iframe {
