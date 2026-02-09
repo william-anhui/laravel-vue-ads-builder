@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Home",
+    "ad_builder": "Ad Builder",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "home": {
+    "eyebrow": "Ad Builder",
+    "title": "Generate advertisement code in seconds",
+    "subtitle": "Upload an image, add text, and export an optimized index.html + scripts.js bundle.",
+    "createAd": "Create Advertisement",
+    "headline": "Headline",
+    "headlinePlaceholder": "New summer collection",
+    "bodyText": "Body Text",
+    "bodyPlaceholder": "Short description of the offer.",
+    "ctaText": "Call to Action Text",
+    "ctaPlaceholder": "Shop now",
+    "ctaUrl": "Call to Action URL",
+    "image": "Image",
+    "generating": "Generating...",
+    "generateAd": "Generate Ad",
+    "clearData": "Clear data",
+    "uploadImage": "Please upload an image.",
+    "previewDownloads": "Preview & Downloads",
+    "showPreview": "Show Preview",
+    "copyUrl": "Copy URL",
+    "copied": "Copied!",
+    "downloadHtml": "Download index.html",
+    "downloadScript": "Download scripts.js",
+    "downloadBoth": "Download both",
+    "emptyState": "Generate an ad to preview and download the files.",
+    "trackPrompt": "Login or register to track ads metric.",
+    "or": "or"
+  },
+  "dashboard": {
+    "title": "Ad Dashboard",
+    "loginPrompt": "Please log in to view the dashboard.",
+    "goToLogin": "Go to login",
+    "loading": "Loading...",
+    "loadError": "Failed to load dashboard.",
+    "colId": "ID",
+    "colHeadline": "Headline",
+    "colImage": "Image",
+    "colImpressions": "Impressions",
+    "colClicks": "Clicks",
+    "colCreated": "Created",
+    "colActions": "Actions",
+    "preview": "Preview",
+    "copyUrl": "Copy URL",
+    "copied": "Copied!",
+    "download": "Download"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "email": "Email",
+    "password": "Password",
+    "signingIn": "Signing in...",
+    "signIn": "Sign in",
+    "loginFailed": "Login failed.",
+    "registerTitle": "Create an account",
+    "name": "Name",
+    "confirmPassword": "Confirm Password",
+    "creating": "Creating...",
+    "createAccount": "Create account",
+    "registerFailed": "Registration failed."
+  },
+  "profile": {
+    "title": "Profile",
+    "loginPrompt": "Please log in to update your profile.",
+    "name": "Name",
+    "email": "Email",
+    "changePassword": "Change Password (optional)",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "saving": "Saving...",
+    "save": "Save changes",
+    "updateSuccess": "Profile updated successfully.",
+    "updateFailed": "Failed to update profile."
+  },
+  "preview": {
+    "title": "Ad Preview",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "close": "Close preview"
+  },
+  "common": {
+    "unexpectedError": "Unexpected error."
+  }
+}
